@@ -1,0 +1,13 @@
+# LangGraph Plan-and-Execute(真实联网搜索版)依赖
+# 已在 Python 3.9.6 上验证可用
+langgraph>=0.6,<0.7
+langchain>=0.3,<0.4
+langchain-openai>=0.3,<0.4
+langchain-community>=0.3,<0.4
+
+# 免费、无需 key 的网页搜索(DuckDuckGo)
+ddgs>=9.0
+
+# 可选:更稳定的搜索服务 Tavily(需要免费 key:https://tavily.com)
+# 配置了 TAVILY_API_KEY 后脚本会自动优先使用它
+langchain-tavily>=0.1

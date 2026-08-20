@@ -1,0 +1,5 @@
+# LangGraph Plan-and-Execute Demo 依赖
+# 这些版本已在 Python 3.9.6 上验证可用
+langgraph>=0.6,<0.7
+langchain>=0.3,<0.4
+langchain-openai>=0.3,<0.4
